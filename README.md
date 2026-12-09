@@ -1,2 +1,2 @@
-# CALCULATOR
-Calculation with 2-4 numbers (addition, subtraction, multiplication and division)
+# 🧮 CALCULATOR
+# 🔢 Вычисления с 2–4 числами (сложение, вычитание, умножение и деление)
